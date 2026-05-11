@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Cyber-Skills<br>🌱 I’m currently learning SOC<br>💬 Ask me about Tech & Maths<br>⚡ Fun fact: Introvert~ 💫KAU 🇵🇰-🇸🇦
+🔭 I’m currently working on Cyber-Skills<br>🌱 I’m currently learning SOC<br>💬 Ask me about Tech & Maths<br>⚡ Fun fact: Introvert~<br>💫KAU<br>🔭🇵🇰-🇸🇦
 
 
 ## 🌐 Socials:
