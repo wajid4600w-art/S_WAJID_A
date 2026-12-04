@@ -1,4 +1,4 @@
-<!-- Animated Wave Header -->
+<!--- Animated Wave Header --->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Wajid%20Ali&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity-Focused%20IT%20Undergraduate%20%7C%20Network%20Security%20%26%20Automation&descAlignY=60&descSize=16" width="100%" />
 </div>
