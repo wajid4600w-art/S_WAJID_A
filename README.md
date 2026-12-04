@@ -1,21 +1,67 @@
-# 💫 About Me:
-🔭 I’m currently working on Cyber-Skills<br>🌱 I’m currently learning SOC<br>💬 Ask me about Tech & Maths<br>⚡ Fun fact: Introvert~<br>💫KAU<br>🔭🇵🇰-🇸🇦
+<!-- Animated Wave Header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=Wajid%20Ali&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity-Focused%20IT%20Undergraduate%20%7C%20Network%20Security%20%26%20Automation&descAlignY=60&descSize=16" width="100%" />
+</div>
 
+<!-- Animated Typing Subtitle -->
+<div align="center">
+  <a href="https://cydevlab.stream">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00C853&center=true&vCenter=true&width=760&lines=BTech+IT+Student+%40+King+Abdulaziz+University;Network+Security+Auditing+%E2%80%A2+Endpoint+Protection;Building+Secure+Web+Apps+%26+Data+Automation+Workflows" alt="Typing SVG" />
+  </a>
+</div>
+
+# 💫 About Me:
+🔭 I’m currently working on Network Security & Cyber Labs<br>🌱 I’m currently learning SOC, SIEM & Endpoint Security<br>💬 Ask me about Cybersecurity, Python & Tech<br>⚡ Fun fact: I audit home networks for fun<br>💫 BTech IT @ KAU<br>📍 Jeddah 🇸🇦
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wajidali_2) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]((https://www.linkedin.com/in/wajid-ali-840922185))  [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:wajid4600w@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wajid-ali-840922185) [![Live App](https://img.shields.io/badge/Live_Demo-cydevlab.stream-00C853?style=for-the-badge&logo=cloudflare&logoColor=white)](https://cydevlab.stream) [![email](https://img.shields.io/badge/Email-Wajid4600w%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Wajid4600w@gmail.com)
+
+---
+
+# 🛡️ Security & Networking Tools:
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Nmap](https://img.shields.io/badge/Nmap-00599C?style=for-the-badge&logo=linux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh_SIEM-00A9E0?style=for-the-badge&logo=wazuh&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 # 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+---
+
+# 📌 Featured Projects:
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **Home Network Security Audit** | Audited 7 networked devices (laptop, 2 desktops, 4 smartphones) from Linux using Nmap and `netstat` to detect open ports, outdated firmware, and router misconfigurations, applying remediation fixes. | `Linux` `Nmap` `netstat` `Wireshark` |
+| **[SBS Smart Capture](https://cydevlab.stream)** | Full-stack expense & receipt tracking web application featuring OCR extraction, voice input, salted password hashing, and QR TOTP 2FA authentication. | `Python` `Flask` `SQLite` `Cloudflare` |
+| **Cybersecurity Lab Writeups** | Technical reports covering reconnaissance, Burp Suite interception, SQL injection, and OWASP Top 10 vulnerability assessments on DVWA. | `Kali Linux` `Burp Suite` `OWASP` |
+| **Inventory & Reporting Automation** | Relational database schemas and automated notification workflows built in Microsoft Access, Excel, and Python (`openpyxl`) to streamline stock tracking. | `Microsoft Access` `Excel` `Python` |
+
+---
+
+# 🎓 Certifications & Honors:
+- **Endpoint Security** — Cisco (`Aug 2026`)
+- **Networking Basics** — Cisco (`Jul 2026`)
+- **Kanz AI Training Hackathon** — Kanz (`Jul 2026`) • *World Record Participation Certificate*
+- **Introduction to Cybersecurity** — Cisco Networking Academy (`Jun 2026`)
+- **Cybersecurity Essentials** — Coursera (`Jan 2026`)
+- **Certificate of Excellence** — King Abdulaziz University (`Jan 2025`)
+
+---
+
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=S_WAJID_A&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=S_WAJID_A&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=S_WAJID_A&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api?username=Mercsun&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Mercsun&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mercsun&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Mercsun&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=S_WAJID_A&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=Mercsun&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Animated Wave Footer -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
+</div>
