@@ -30,10 +30,10 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
+| **[SBS Smart Capture](https://github.com/wajid4600w-art/sbs-smart-capture)** | Full-stack expense & receipt tracking web application ([Live Demo](https://cydevlab.stream)) featuring OCR extraction, voice input, salted password hashing, and QR TOTP 2FA authentication. | `Python` `Flask` `SQLite` `Cloudflare` |
 | **Home Network Security Audit** | Audited 7 networked devices (laptop, 2 desktops, 4 smartphones) from Linux using Nmap and `netstat` to detect open ports, outdated firmware, and router misconfigurations, applying remediation fixes. | `Linux` `Nmap` `netstat` `Wireshark` |
-| **[SBS Smart Capture](https://cydevlab.stream)** | Full-stack expense & receipt tracking web application featuring OCR extraction, voice input, salted password hashing, and QR TOTP 2FA authentication. | `Python` `Flask` `SQLite` `Cloudflare` |
+| **[Burnout Insights](https://github.com/wajid4600w-art/Burnout-Insights)** | Data analysis and visualization project exploring workload and burnout patterns. | `Python` `Data Analysis` |
 | **Cybersecurity Lab Writeups** | Technical reports covering reconnaissance, Burp Suite interception, SQL injection, and OWASP Top 10 vulnerability assessments on DVWA. | `Kali Linux` `Burp Suite` `OWASP` |
-| **Inventory & Reporting Automation** | Relational database schemas and automated notification workflows built in Microsoft Access, Excel, and Python (`openpyxl`) to streamline stock tracking. | `Microsoft Access` `Excel` `Python` |
 
 ---
 
@@ -48,18 +48,18 @@
 ---
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Mercsun&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Mercsun&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Mercsun&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.shion.dev/api?username=wajid4600w-art&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=wajid4600w-art&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=wajid4600w-art&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Mercsun&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=wajid4600w-art&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Mercsun&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=wajid4600w-art&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Animated Wave Footer -->
 <div align="center">
