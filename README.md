@@ -1,15 +1,17 @@
 <div align="center">
   <a href="https://cydevlab.stream">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=820&lines=BTech+IT+Student+%40+King+Abdulaziz+University;Network+Security+Auditing+%E2%80%A2+Endpoint+Protection;Building+Secure+Web+Apps+%26+Data+Automation+Workflows" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=9CA3AF&center=true&vCenter=true&width=820&lines=BTech+IT+Student+%40+King+Abdulaziz+University;Network+Security+Auditing+%E2%80%A2+Endpoint+Protection;Building+Secure+Web+Apps+%26+Data+Automation+Workflows" alt="Typing SVG" />
   </a>
+</div>
+<div align="center">
+  <h1>WAJID ALI</h1>
+  <p><code>CYBERSECURITY-FOCUSED IT UNDERGRADUATE // NETWORK SECURITY & AUTOMATION</code></p>
 </div>
 <div align="center">
   <!-- Animated Obsidian Vortex & Binary Flow Banner -->
   <img src="./binary_snake_dashboard.gif" width="70%" alt="Wajid Ali | Cybersecurity and Networking Banner" />
 </div>
-# 👨‍💻 Wajid Ali
 
-### Cybersecurity-Focused IT Undergraduate | Network Security & Automation
 
 
 
