@@ -11,7 +11,7 @@
 ### Cybersecurity-Focused IT Undergraduate | Network Security & Automation
 <div align="center">
   <!-- Animated Obsidian Vortex & Binary Flow Banner -->
-  <img src="./binary_snake_dashboard.gif" width="100%" alt="Wajid Ali | Cybersecurity and Networking Banner" />
+  <img src="./binary_snake_dashboard.gif" width="80%" alt="Wajid Ali | Cybersecurity and Networking Banner" />
 </div>
 
 
