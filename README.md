@@ -1,8 +1,6 @@
-
-
 <div align="center">
   <a href="https://cydevlab.stream">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=E0444E&center=true&vCenter=true&width=820&lines=BTech+IT+Student+%40+King+Abdulaziz+University;Network+Security+Auditing+%E2%80%A2+Endpoint+Protection;Building+Secure+Web+Apps+%26+Data+Automation+Workflows" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=820&lines=BTech+IT+Student+%40+King+Abdulaziz+University;Network+Security+Auditing+%E2%80%A2+Endpoint+Protection;Building+Secure+Web+Apps+%26+Data+Automation+Workflows" alt="Typing SVG" />
   </a>
 </div>
 <div align="center">
@@ -96,17 +94,13 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=wajid4600w-art&theme=dark&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=wajid4600w-art&theme=dark&hide_border=true" height="165" alt="GitHub streak" />
-  <br/>
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=wajid4600w-art&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=wajid4600w-art&theme=dark&hide_border=false&border_color=2a2d36&bg_color=070709&title_color=c92a37&icon_color=c92a37&text_color=d1d5db&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://streak-stats.demolab.com/?user=wajid4600w-art&theme=dark&hide_border=false&border=2a2d36&background=070709&ring=c92a37&fire=c92a37&currStreakLabel=c92a37&sideLabels=d1d5db&dates=8b949e" height="165" alt="GitHub Streak" />
+  <br />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wajid4600w-art&theme=dark&hide_border=false&border_color=2a2d36&bg_color=070709&title_color=c92a37&text_color=d1d5db&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
 </div>
 
-## 🏆 GitHub Trophies
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wajid4600w-art&theme=darkhub&no-frame=true&no-bg=true&margin-w=4" alt="GitHub trophies" />
-</div>
 
 ## ✍️ Random Dev Quote
 
