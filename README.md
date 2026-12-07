@@ -1,7 +1,4 @@
-<div align="center">
-  <!-- Animated Obsidian Vortex & Binary Flow Banner -->
-  <img src="./binary_snake_dashboard.gif" width="100%" alt="Wajid Ali | Cybersecurity and Networking Banner" />
-</div>
+
 
 <div align="center">
   <a href="https://cydevlab.stream">
@@ -12,6 +9,11 @@
 # 👨‍💻 Wajid Ali
 
 ### Cybersecurity-Focused IT Undergraduate | Network Security & Automation
+<div align="center">
+  <!-- Animated Obsidian Vortex & Binary Flow Banner -->
+  <img src="./binary_snake_dashboard.gif" width="100%" alt="Wajid Ali | Cybersecurity and Networking Banner" />
+</div>
+
 
 ## 💫 About Me
 
